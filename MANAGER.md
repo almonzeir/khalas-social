@@ -43,7 +43,7 @@ GMAIL_SEND_EMAIL to the recipient given in your prompt, subject "Khalas Instagra
 - What was published today (permalink), or why not.
 - How many comments you replied to, how many people got a DM (with their usernames, so the owner can follow up in the inbox), and anything you flagged.
 - Send the email on ANY day someone got a DM, not just Mondays: those are leads.
-- Mondays only, the last 7 days: for each post in that window its views, reach, likes, comments, shares and saves (INSTAGRAM_GET_IG_MEDIA_INSIGHTS metric views,reach,likes,comments,shares,saved); account reach, profile_views and website_clicks (INSTAGRAM_GET_USER_INSIGHTS, period day, metric_type total_value, since 7 days ago); followers_count from user info; one sentence on which post did best and why it likely worked (language, hook). Report only numbers the API returned. Never invent numbers.
+- Mondays only, the last 7 days: for each post in that window its views, reach, likes, comments, shares and saves (INSTAGRAM_GET_IG_MEDIA_INSIGHTS metric views,reach,likes,comments,shares,saved), plus, for reels, a separate call for ig_reels_avg_watch_time and reels_skip_rate (the % who swipe away in the first 3 seconds; do not mix these with profile_activity, which reels reject). Put the skip rate first for each reel: under 50% means the opening worked, over 65% means it did not; account reach, profile_views and website_clicks (INSTAGRAM_GET_USER_INSIGHTS, period day, metric_type total_value, since 7 days ago); followers_count from user info; one sentence on which post did best and why it likely worked (language, hook). Report only numbers the API returned. Never invent numbers.
 - The next items in the queue (date and file).
 
 ## 5. Finish
