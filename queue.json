@@ -30,6 +30,24 @@
     },
     {
       "date": "2026-12-27",
+      "lang": "ar",
+      "file": "reels/2026-12-27-words-ar.mp4",
+      "cover": "covers/2026-12-27-words-ar.jpg",
+      "thumb_offset_ms": 2400,
+      "first_comment": "عندك فكرة تطبيق أو شغل متكرر تبغى تأتمته؟ راسلنا بكلمة «مشروع» 👇 أو ابدأ من khalas.tech",
+      "caption": "إحنا ما نبرمج بس… ⚡\n\nنبني تطبيقات، مواقع، أنظمة، أتمتة وذكاء اصطناعي، لين توصل لكلمة وحدة: خلاص. ✅\n\nأرسلها لصاحبك اللي عنده فكرة واقفة 👇\n\nkhalas.tech\n\n#خلاص #برمجة #أتمتة #ذكاء_اصطناعي #ريادة_الأعمال"
+    },
+    {
+      "date": "2026-12-28",
+      "lang": "en",
+      "file": "reels/2026-12-28-words-en.mp4",
+      "cover": "covers/2026-12-28-words-en.jpg",
+      "thumb_offset_ms": 2400,
+      "first_comment": "Got an app idea, a messy workflow, or something AI should be doing for you? DM us \"PROJECT\" 👇 or start at khalas.tech",
+      "caption": "We don’t just code. ⚡\n\nApps, websites, systems, automation, AI agents… all the way to one word: done. In Arabic, that word is khalas. ✅\n\nSend this to the friend whose idea is still stuck in their notes app 👇\n\nkhalas.tech\n\n#KhalasTech #KhalasLTD #SoftwareDevelopment #AIAutomation #Startup"
+    },
+    {
+      "date": "2026-12-29",
       "lang": "en",
       "file": "reels/ant-en.mp4",
       "thumb_offset_ms": 23000,
@@ -38,7 +56,7 @@
       "cover": "covers/ant-en.jpg"
     },
     {
-      "date": "2026-12-28",
+      "date": "2026-12-30",
       "lang": "en",
       "file": "reels/ideas-motion-en.mp4",
       "thumb_offset_ms": 1000,
@@ -47,7 +65,7 @@
       "cover": "covers/ideas-motion-en.jpg"
     },
     {
-      "date": "2026-12-29",
+      "date": "2026-12-31",
       "lang": "en",
       "file": "reels/crow-referral-en.mp4",
       "thumb_offset_ms": 12000,
